@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Medical imaging data (DO NOT commit patient data)
+*.nii
+*.nii.gz
+*.dcm
+*.dicom
+*.nrrd
+*.mha
+*.mhd
+*.raw
+*.tif
+*.tiff
+
+# Model artifacts (large binary files)
+models/*.joblib
+models/*.pkl
+models/*.h5
+models/*.pt
+
+# Output
+output/
+results/
+*.csv
+
+# Logs
+*.log
+
+# Temporary
+tmp/
+temp/
+*.bak
